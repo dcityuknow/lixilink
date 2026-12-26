@@ -1,0 +1,31 @@
+{
+  "name": "paylink-stellar",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PayLink: send XLM or USDC with a link; the recipient needs no wallet. Stellar testnet.",
+  "scripts": {
+    "start": "node server.mjs",
+    "deploy": "node server.mjs",
+    "evidence": "node scripts/smoke.bundle.mjs",
+    "dev": "vite",
+    "build": "vite build && node scripts/bundle-smoke.mjs",
+    "test": "node --test test/offline.mjs && node test/evidence.mjs",
+    "test:e2e": "node test/e2e.mjs"
+  },
+  "dependencies": {
+    "@stellar/freighter-api": "^6.0.2",
+    "@stellar/stellar-sdk": "^14.0.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.0",
+    "vite": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
