@@ -5,17 +5,18 @@
   "type": "module",
   "description": "LixiLink: send XLM or USDC with a link; the recipient needs no wallet. Stellar testnet.",
   "scripts": {
-    "start": "node server.mjs",
-    "deploy": "node server.mjs",
+    "start": "node run.mjs",
     "evidence": "node scripts/smoke.bundle.mjs",
     "dev": "vite",
     "build": "vite build && node scripts/bundle-smoke.mjs",
-    "test": "node --test test/offline.mjs && node test/evidence.mjs",
-    "test:e2e": "node test/e2e.mjs"
+    "test": "node --test test/offline.mjs test/pool.mjs && node test/evidence.mjs",
+    "test:e2e": "node test/e2e.mjs",
+    "contract": "node scripts/contract.bundle.mjs",
+    "serve": "node server.mjs"
   },
   "dependencies": {
     "@stellar/freighter-api": "^6.0.2",
-    "@stellar/stellar-sdk": "^14.0.0",
+    "@stellar/stellar-sdk": "^16.4.1",
     "qrcode": "^1.5.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
@@ -26,6 +27,9 @@
     "vite": "^6.0.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
+  },
+  "overrides": {
+    "axios": "^1.22.0"
   }
 }
