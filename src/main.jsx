@@ -27,7 +27,7 @@ function App() {
 
   return <I18n.Provider value={i18n}><main>
     <header className="no-print">
-      <div><h1>PayLink</h1><p>{t("tagline")}</p></div>
+      <div><h1>LixiLink</h1><p>{t("tagline")}</p></div>
       <button type="button" className="quiet" onClick={() => setLang(lang === "en" ? "vi" : "en")}>{lang === "en" ? "Tiếng Việt" : "English"}</button>
     </header>
     <p className="badge no-print">{t("testnet")}</p>

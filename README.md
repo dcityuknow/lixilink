@@ -1,15 +1,15 @@
-# PayLink: money in a link
+# LixiLink: money in a link, no wallet needed
 
 Send XLM or USDC on Stellar as a link or QR code. **The person receiving it needs no wallet**: claiming the link opens one for them in the same transaction. If nobody claims it in time, the sender takes it back, enforced by the ledger.
 
 Built for Stellar Hacks: Full Orbit. Testnet only.
 
 ## Why
-The hardest step of sending crypto to family or friends is the first one: the recipient has to install a wallet, fund it and send you an address before you can pay them. PayLink turns that around. Money goes out first; the wallet appears when it is claimed.
+The hardest step of sending crypto to family or friends is the first one: the recipient has to install a wallet, fund it and send you an address before you can pay them. LixiLink turns that around. Money goes out first; the wallet appears when it is claimed.
 
 ## What it does
 - **Wallet-less claim.** One atomic transaction claims the money, opens the recipient's account and closes the temporary one. No faucet, no fee for the recipient, no sign-up.
-- **Lucky envelopes.** Up to 20 links in a single transaction, split equally or at random, with printable QR slips and CSV export. A digital take on the Lunar New Year red envelope (lì xì), also usable for giveaways and small payouts.
+- **Lucky envelopes.** Up to 20 links in a single transaction, split equally or at random, with printable QR slips and CSV export. The name comes from lì xì, the Vietnamese Lunar New Year red envelope; this is its digital form, also usable for giveaways and small payouts.
 - **Expiry enforced on-chain.** Claim predicates give the recipient the money before the deadline and the sender after it.
 - **XLM and USDC** (or any issued asset in the library), including trustline setup inside the claim.
 - **Two wallets:** a browser key for instant demos, or the Freighter extension.
@@ -42,7 +42,7 @@ A link is `<site>/#/c/<one-time secret>.<balance id>.<expiry>[.<note>]`. Everyth
 - A link is like cash: whoever holds it can claim it.
 - The holder of a link also controls the one-time account, so they could remove its starter XLM outside this app. The money in the claimable balance is still protected by its predicates; "Take money back" detects this and claims the money alone.
 - The browser wallet secret lives in `localStorage`. Fine for testnet; a real-money version should use a hardware wallet, Freighter or passkeys.
-- `npm audit` currently reports advisories in transitive dependencies of the Stellar SDK (`toml`) and Freighter API (`semver`). PayLink does not parse TOML or version ranges itself. Upgrading is a major-version change and has not been done.
+- `npm audit` currently reports advisories in transitive dependencies of the Stellar SDK (`toml`) and Freighter API (`semver`). LixiLink does not parse TOML or version ranges itself. Upgrading is a major-version change and has not been done.
 
 ## Test status
 | What | Status |

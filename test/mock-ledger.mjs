@@ -1,4 +1,4 @@
-// A small in-memory SIMULATION of the parts of Stellar that PayLink uses: reserves, signatures, predicates,
+// A small in-memory SIMULATION of the parts of Stellar that LixiLink uses: reserves, signatures, predicates,
 // atomic transactions and the matching Horizon endpoints. It is a test double, NOT proof of testnet behaviour.
 import http from "node:http";
 import { Keypair, Networks, TransactionBuilder } from "@stellar/stellar-sdk";

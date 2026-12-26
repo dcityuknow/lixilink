@@ -5,8 +5,8 @@ import * as T from "./tx.js";
 
 // Node scripts may point at another Horizon (used by the offline simulator). Browsers always use testnet.
 const env = (typeof process !== "undefined" && process.env) || {};
-export const HORIZON = env.PAYLINK_HORIZON || "https://horizon-testnet.stellar.org";
-const FRIENDBOT = env.PAYLINK_FRIENDBOT || "https://friendbot.stellar.org";
+export const HORIZON = env.LIXILINK_HORIZON || "https://horizon-testnet.stellar.org";
+const FRIENDBOT = env.LIXILINK_FRIENDBOT || "https://friendbot.stellar.org";
 export const server = new Horizon.Server(HORIZON, { allowHttp: HORIZON.startsWith("http://") });
 export const explorerTx = (h) => `https://stellar.expert/explorer/testnet/tx/${h}`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

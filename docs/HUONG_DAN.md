@@ -6,8 +6,8 @@
    ```
    git init -b main
    git add .
-   git commit -m "PayLink v2"
-   git remote add origin https://github.com/<tên-bạn>/paylink-stellar.git
+   git commit -m "LixiLink v2"
+   git remote add origin https://github.com/<tên-bạn>/lixilink-stellar.git
    git push -u origin main
    ```
 4. **Link demo:** trên GitHub vào Settings → Pages → Source: chọn *GitHub Actions*. Nếu lần chạy đầu đã lỗi, vào tab Actions bấm *Re-run all jobs*.

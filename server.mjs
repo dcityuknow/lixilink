@@ -1,4 +1,4 @@
-// Zero-dependency static server: only Node 18+ is needed to run PayLink.
+// Zero-dependency static server: only Node 18+ is needed to run LixiLink.
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
@@ -19,11 +19,11 @@ const server = http.createServer((q, r) => {
   fs.createReadStream(file).pipe(r);
 });
 server.on("error", (e) => {
-  console.error(e.code === "EADDRINUSE" ? `Port ${port} is busy. PayLink may already be running: open http://localhost:${port}` : e.message);
+  console.error(e.code === "EADDRINUSE" ? `Port ${port} is busy. LixiLink may already be running: open http://localhost:${port}` : e.message);
   process.exit(1);
 });
 server.listen(port, "127.0.0.1", () => {
   const url = `http://localhost:${port}`;
-  console.log(`PayLink running at ${url}  (Ctrl+C to stop)`);
+  console.log(`LixiLink running at ${url}  (Ctrl+C to stop)`);
   if (!process.env.NO_OPEN) exec(`${process.platform === "win32" ? 'start ""' : process.platform === "darwin" ? "open" : "xdg-open"} ${url}`);
 });

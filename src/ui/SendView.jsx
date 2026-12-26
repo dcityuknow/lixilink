@@ -56,7 +56,7 @@ export default function SendView({ signer, onSigned }) {
   function downloadCsv() {
     const rows = [["number", "amount", "asset", "link"], ...result.items.map((r, i) => [i + 1, T.trimAmount(r.amount), T.assetCode(r.asset), r.link])];
     const url = URL.createObjectURL(new Blob([rows.map((r) => r.map(csvCell).join(",")).join("\r\n")], { type: "text/csv" }));
-    const a = Object.assign(document.createElement("a"), { href: url, download: "paylink-envelopes.csv" });
+    const a = Object.assign(document.createElement("a"), { href: url, download: "lixilink-envelopes.csv" });
     a.click(); URL.revokeObjectURL(url);
   }
 

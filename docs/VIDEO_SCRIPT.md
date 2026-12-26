@@ -4,7 +4,7 @@ Record on the deployed site, after `docs/EVIDENCE.md` succeeded. Have a phone re
 
 | Time | On screen | Say |
 | --- | --- | --- |
-| 0:00 | App, Send tab | "To send someone crypto today, they first need a wallet. PayLink removes that step." |
+| 0:00 | App, Send tab | "To send someone crypto today, they first need a wallet. LixiLink removes that step." |
 | 0:15 | Type 5 XLM, a message, Create link | "I put 5 XLM and a note in an envelope. One Stellar transaction." |
 | 0:35 | Open "What happened on-chain", then View transaction | "A one-time account and a claimable balance. No server, no contract to trust." |
 | 0:50 | Scan the QR with a phone | "My friend has no wallet, no account, nothing." |

@@ -1,4 +1,4 @@
-// Runs every PayLink flow on Stellar testnet and writes the transaction hashes to docs/EVIDENCE.md.
+// Runs every LixiLink flow on Stellar testnet and writes the transaction hashes to docs/EVIDENCE.md.
 // Run with: npm run evidence   (or double-click CHAY-BANG-CHUNG.bat). Takes about 2 minutes.
 import fs from "node:fs";
 import { Keypair, Operation, TransactionBuilder } from "@stellar/stellar-sdk";
@@ -26,7 +26,7 @@ async function step(title, fn) {
 }
 
 const sender = signerOf(), friend = signerOf(), issuer = signerOf(), newbie = signerOf(), tokenNewbie = signerOf();
-const COIN = { code: "PLDEMO", issuer: issuer.publicKey };
+const COIN = { code: "LXDEMO", issuer: issuer.publicKey };
 let single, envelopes, short_, token;
 
 try {
@@ -50,7 +50,7 @@ try {
   await step("Create a link that expires in 60 seconds", async () => (short_ = await N.createLinks({ signer: sender, amounts: ["3"], seconds: 60 })));
   await step("Wait for expiry, then the sender takes money and reserve back", async () => {
     for (let s = 75; s > 0; s -= 15) { process.stdout.write(`${s}s `); await sleep(N.HORIZON.startsWith("https") ? 15000 : 10); }
-    if (process.env.PAYLINK_SIMULATED) await fetch(`${N.HORIZON}/advance`);
+    if (process.env.LIXILINK_SIMULATED) await fetch(`${N.HORIZON}/advance`);
     return N.reclaimLink({ signer: sender, secret: short_.records[0].secret, balanceId: short_.records[0].balanceId });
   });
   save(true);

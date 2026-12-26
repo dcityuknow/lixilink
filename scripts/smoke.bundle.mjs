@@ -58693,8 +58693,8 @@ var describeTx = (tx) => tx.operations.map((o) => o.type);
 
 // src/lib/net.js
 var env = typeof process !== "undefined" && process.env || {};
-var HORIZON = env.PAYLINK_HORIZON || "https://horizon-testnet.stellar.org";
-var FRIENDBOT = env.PAYLINK_FRIENDBOT || "https://friendbot.stellar.org";
+var HORIZON = env.LIXILINK_HORIZON || "https://horizon-testnet.stellar.org";
+var FRIENDBOT = env.LIXILINK_FRIENDBOT || "https://friendbot.stellar.org";
 var server = new import_stellar_sdk2.Horizon.Server(HORIZON, { allowHttp: HORIZON.startsWith("http://") });
 var explorerTx = (h) => `https://stellar.expert/explorer/testnet/tx/${h}`;
 var sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -58864,7 +58864,7 @@ var friend = signerOf();
 var issuer = signerOf();
 var newbie = signerOf();
 var tokenNewbie = signerOf();
-var COIN = { code: "PLDEMO", issuer: issuer.publicKey };
+var COIN = { code: "LXDEMO", issuer: issuer.publicKey };
 var single;
 var envelopes;
 var short_;
@@ -58892,7 +58892,7 @@ try {
       process.stdout.write(`${s}s `);
       await sleep2(HORIZON.startsWith("https") ? 15e3 : 10);
     }
-    if (process.env.PAYLINK_SIMULATED) await fetch(`${HORIZON}/advance`);
+    if (process.env.LIXILINK_SIMULATED) await fetch(`${HORIZON}/advance`);
     return reclaimLink({ signer: sender, secret: short_.records[0].secret, balanceId: short_.records[0].balanceId });
   });
   save(true);

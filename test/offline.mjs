@@ -5,8 +5,8 @@ import { Keypair } from "@stellar/stellar-sdk";
 import { startMockServer } from "./mock-ledger.mjs";
 
 const mock = await startMockServer();
-process.env.PAYLINK_HORIZON = mock.url;
-process.env.PAYLINK_FRIENDBOT = mock.url;
+process.env.LIXILINK_HORIZON = mock.url;
+process.env.LIXILINK_FRIENDBOT = mock.url;
 const N = await import("../src/lib/net.js");
 const T = await import("../src/lib/tx.js");
 const { encodeLink, parseLink } = await import("../src/lib/link.js");

@@ -1,7 +1,7 @@
 import { createContext, useContext } from "react";
 
 const en = {
-  tagline: "Money in an envelope. Send it as a link; no wallet needed to receive it.",
+  tagline: "Money in a link. No wallet needed.",
   send: "Send", links: "My links", wallet: "Wallet", testnet: "Stellar testnet, play money only",
   one: "One person", many: "Lucky envelopes", amount: "Amount", total: "Total to share", count: "Number of envelopes",
   equal: "Same amount each", lucky: "Random amounts (lucky draw)", note: "Message (optional)", notePh: "Happy new year!",
@@ -14,7 +14,7 @@ const en = {
   empty_links: "No links yet. Create one under Send.", st_open: "Waiting until {time}", st_expired: "Not claimed, ready to take back", st_claimed: "Claimed", st_returned: "Taken back", st_missing: "Never reached the network", st_closed: "Closed", st_unknown: "Checking…",
   take_back: "Take money back", taking: "Returning…", other_wallet: "Made with another wallet ({w})", partial: "Money returned. The starter XLM could not be recovered because someone had already changed the one-time account.",
   you_got: "Someone sent you money", until: "Claim before {time}", expired: "This envelope has expired. Only the sender can take the money back now.", loading: "Opening the envelope…",
-  gone: "This envelope was already claimed or returned.", receive: "Receive it here", receive_hint: "No wallet? One is created in this browser as part of the claim. No sign-up, no fees to pay.", receive_have: "Goes into your PayLink wallet in this browser.",
+  gone: "This envelope was already claimed or returned.", receive: "Receive it here", receive_hint: "No wallet? One is created in this browser as part of the claim. No sign-up, no fees to pay.", receive_have: "Goes into your LixiLink wallet in this browser.",
   elsewhere: "Send it to another Stellar address", address: "Stellar testnet address (starts with G)", use_freighter: "Use my Freighter address", claim_to: "Claim to this address", claiming: "Claiming…",
   done: "The money is yours.", done_new: "Your new wallet is open. Save its secret key now: it is the only way back in if this browser is cleared.", go_wallet: "Open my wallet",
   unverified: "Unverified token. Issuer: {i}", usdc_note: "USDC (Circle testnet)",
@@ -30,7 +30,7 @@ const en = {
 };
 
 const vi = {
-  tagline: "Tiền bỏ phong bì. Gửi bằng một đường link, người nhận không cần có ví trước.",
+  tagline: "Gửi tiền bằng một đường link. Người nhận không cần có ví trước.",
   send: "Gửi", links: "Link của tôi", wallet: "Ví", testnet: "Stellar testnet, chỉ là tiền thử",
   one: "Gửi một người", many: "Lì xì may mắn", amount: "Số tiền", total: "Tổng tiền chia", count: "Số phong bì",
   equal: "Chia đều", lucky: "Ngẫu nhiên (hái lộc)", note: "Lời nhắn (không bắt buộc)", notePh: "Chúc mừng năm mới!",
@@ -43,7 +43,7 @@ const vi = {
   empty_links: "Chưa có link nào. Tạo ở mục Gửi.", st_open: "Đang chờ đến {time}", st_expired: "Chưa ai nhận, thu hồi được", st_claimed: "Đã nhận", st_returned: "Đã thu hồi", st_missing: "Chưa hề lên mạng", st_closed: "Đã đóng", st_unknown: "Đang kiểm tra…",
   take_back: "Lấy lại tiền", taking: "Đang hoàn…", other_wallet: "Tạo bằng ví khác ({w})", partial: "Đã lấy lại tiền. XLM khởi tạo không thu hồi được vì có người đã thay đổi tài khoản tạm.",
   you_got: "Bạn được gửi tiền", until: "Nhận trước {time}", expired: "Phong bì đã hết hạn. Giờ chỉ người gửi lấy lại được.", loading: "Đang mở phong bì…",
-  gone: "Phong bì này đã được nhận hoặc đã thu hồi.", receive: "Nhận ngay tại đây", receive_hint: "Chưa có ví? Ví được tạo trên trình duyệt này cùng lúc với việc nhận tiền. Không đăng ký, không trả phí.", receive_have: "Tiền vào ví PayLink trên trình duyệt này.",
+  gone: "Phong bì này đã được nhận hoặc đã thu hồi.", receive: "Nhận ngay tại đây", receive_hint: "Chưa có ví? Ví được tạo trên trình duyệt này cùng lúc với việc nhận tiền. Không đăng ký, không trả phí.", receive_have: "Tiền vào ví LixiLink trên trình duyệt này.",
   elsewhere: "Chuyển đến địa chỉ Stellar khác", address: "Địa chỉ Stellar testnet (bắt đầu bằng G)", use_freighter: "Dùng địa chỉ Freighter", claim_to: "Nhận về địa chỉ này", claiming: "Đang nhận…",
   done: "Tiền đã là của bạn.", done_new: "Ví mới đã mở. Hãy lưu khóa bí mật ngay: đó là cách duy nhất vào lại nếu trình duyệt bị xóa dữ liệu.", go_wallet: "Mở ví của tôi",
   unverified: "Token chưa xác minh. Nhà phát hành: {i}", usdc_note: "USDC (Circle testnet)",

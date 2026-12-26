@@ -1,9 +1,9 @@
 {
-  "name": "paylink-stellar",
+  "name": "lixilink-stellar",
   "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "PayLink: send XLM or USDC with a link; the recipient needs no wallet. Stellar testnet.",
+  "description": "LixiLink: send XLM or USDC with a link; the recipient needs no wallet. Stellar testnet.",
   "scripts": {
     "start": "node server.mjs",
     "deploy": "node server.mjs",
